@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="FitGenZ AI - Your intelligent fitness companion. Chat with AI for personalized workouts, nutrition tips, and motivation.">
+    <meta name="theme-color" content="#6366F1">
+    <title>FitGenZ AI - Your Smart Fitness Companion</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+    
+
+    <script src="https://cdn.botpress.cloud/webchat/v3.5/inject.js"></script>
+    <script src="https://files.bpcontent.cloud/2025/11/17/05/20251117050522-FHRF2DKX.js" defer></script>
+    
+    
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>💪 FitGenZ AI</h1>
+                <p class="tagline">Your Smart Fitness Companion</p>
+            </div>
+            <nav class="nav-menu">
+                <a href="#home" class="nav-link active">Chat</a>
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#how-it-works" class="nav-link">How It Works</a>
+                <a href="#about" class="nav-link">About</a>
+            </nav>
+            <button class="hamburger" id="hamburgerBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Your Personal AI Fitness Coach</h2>
+            <p>Chat with FitGenZ to get instant workout plans, nutrition advice, and personalized fitness guidance.</p>
+            <div class="hero-badges">
+                <span class="badge">🏠 Home Workouts</span>
+                <span class="badge">🧒 Ages 13–19</span>
+                <span class="badge">🛡️ Beginner-Friendly</span>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="emoji-large">🤖</div>
+        </div>
+    </section>
+
+    <!-- Chat Interface -->
+    <section id="chat-section" class="chat-section hidden">
+        <div class="chat-container">
+            <div class="chat-header">
+                <h3>💪 FitGenZ AI Chat</h3>
+                <p>Ask me anything about fitness!</p>
+                <button class="close-chat" id="closeChatBtn">×</button>
+            </div>
+            
+            <div class="chat-messages" id="chatMessages">
+                <div class="message bot-message">
+                    <div class="message-avatar">🤖</div>
+                    <div class="message-content">
+                        <p>Hey there! 👋 I'm FitGenZ, your AI fitness coach. I can help you with workout plans, nutrition tips, motivation, and so much more!</p>
+                        <p style="margin-top: 10px; font-size: 0.9rem; opacity: 0.8;">What can I help you with today?</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chat-input-area">
+                <div class="quick-options">
+                    <button class="quick-btn" data-message="Create a beginner workout plan">🏋️ Workout Plan</button>
+                    <button class="quick-btn" data-message="Give me healthy meal ideas">🍎 Meal Ideas</button>
+                    <button class="quick-btn" data-message="Motivate me to exercise">💪 Motivation</button>
+                </div>
+                <div class="input-group">
+                    <input 
+                        type="text" 
+                        id="messageInput" 
+                        class="chat-input" 
+                        placeholder="Ask me anything... (e.g., 'Best exercises for abs?')"
+                    >
+                    <button class="send-btn" id="sendBtn">Send</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2>Why FitGenZ AI?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-emoji">🤖</div>
+                    <h3>AI-Powered</h3>
+                    <p>Advanced AI that understands your fitness goals and provides instant, personalized guidance.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-emoji">⚡</div>
+                    <h3>Instant Answers</h3>
+                    <p>Get real-time responses to all your fitness questions, no waiting around.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-emoji">🎯</div>
+                    <h3>Personalized</h3>
+                    <p>Tailored plans based on your fitness level, goals, and available time.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-emoji">📱</div>
+                    <h3>Always Available</h3>
+                    <p>Chat anytime, anywhere. Your fitness coach is always in your pocket.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-emoji">💡</div>
+                    <h3>Smart Tips</h3>
+                    <p>Get science-backed advice on nutrition, workouts, and healthy habits.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-emoji">🏆</div>
+                    <h3>Motivational</h3>
+                    <p>Daily motivation and encouragement to keep you on track with your fitness journey.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <h2>How FitGenZ Works</h2>
+            <div class="steps-grid">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Ask Anything</h3>
+                    <p>Just type your fitness question or request in the chat box. The more details you provide, the better!</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Get AI Response</h3>
+                    <p>FitGenZ analyzes your request and provides instant, personalized recommendations.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Follow Your Plan</h3>
+                    <p>Execute the workout or meal plan and share your progress with FitGenZ.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>Get Feedback</h3>
+                    <p>Receive adjustments and improvements based on your feedback and progress.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fitness Methods Section -->
+    <section id="methods" class="methods-section">
+        <div class="container">
+            <h2>Explore Your Fitness Options</h2>
+            <p class="section-subtitle">Choose the fitness method that suits your lifestyle and goals</p>
+            <div class="methods-grid">
+                <div class="method-card">
+                    <div class="method-icon">�</div>
+                    <h3>Home Workouts</h3>
+                    <div class="method-content">
+                        <p><strong>What it is:</strong> Using your own body weight and minimal equipment to exercise at home (push-ups, squats, planks, yoga, etc.).</p>
+                        <h4>How to get fit:</h4>
+                        <ul>
+                            <li>Practice bodyweight exercises</li>
+                            <li>Follow home workout videos or routines</li>
+                            <li>Use basic equipment (dumbbells, resistance bands)</li>
+                            <li>Create a consistent home routine</li>
+                        </ul>
+                        <h4>Benefits for teens:</h4>
+                        <ul>
+                            <li>No gym membership needed</li>
+                            <li>Privacy and comfort at home</li>
+                            <li>Flexible scheduling</li>
+                            <li>Cost-effective fitness solution</li>
+                        </ul>
+                    </div>
+                    <button class="method-toggle" data-method="home">Learn More ▼</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quiz/Assessment Section -->
+    <section id="quiz" class="quiz-section">
+        <div class="container">
+            <h2>Get Your Personalized Fitness Plan</h2>
+            <p class="section-subtitle">Answer a few quick questions to receive a customized workout and nutrition plan</p>
+            
+            <form id="assessmentForm" class="assessment-form">
+                <div class="form-group">
+                    <label for="age">What's your age? (13-19)</label>
+                    <input 
+                        type="number" 
+                        id="age" 
+                        name="age" 
+                        min="13" 
+                        max="19" 
+                        placeholder="e.g., 16"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="fitnessLevel">What's your current fitness level?</label>
+                    <select id="fitnessLevel" name="fitnessLevel" required>
+                        <option value="">Select your fitness level</option>
+                        <option value="beginner">Beginner (New to fitness)</option>
+                        <option value="intermediate">Intermediate (1-2 workouts per week)</option>
+                        <option value="advanced">Advanced (3+ workouts per week)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="goal">What's your main fitness goal?</label>
+                    <select id="goal" name="goal" required>
+                        <option value="">Select your fitness goal</option>
+                        <option value="lose-weight">💪 Lose Weight</option>
+                        <option value="gain-muscle">🦵 Gain Muscle</option>
+                        <option value="general-health">❤️ General Health</option>
+                        <option value="sports-performance">⚽ Sports Performance</option>
+                        <option value="confidence">😎 Build Confidence</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="time">How much time can you dedicate per week?</label>
+                    <select id="time" name="time" required>
+                        <option value="">Select time commitment</option>
+                        <option value="30min">30 minutes</option>
+                        <option value="30-60min">30-60 minutes</option>
+                        <option value="60-90min">60-90 minutes</option>
+                        <option value="90plus">90+ minutes</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-large">Generate My Plan</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section id="results" class="results-section hidden">
+        <div class="container">
+            <h2>Your Personalized Fitness Plan</h2>
+            <div id="resultsContent" class="results-content"></div>
+            <button id="backToQuizBtn" class="btn btn-secondary">← Take Quiz Again</button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About FitGenZ</h2>
+            <p>FitGenZ AI is an intelligent fitness companion designed to make fitness accessible, personalized, and fun. Whether you're a complete beginner or an advanced athlete, FitGenZ adapts to your needs and helps you achieve your fitness goals faster.</p>
+            <p style="margin-top: 1rem;">Powered by cutting-edge AI technology and trained on thousands of fitness routines, nutrition plans, and health insights, FitGenZ delivers expert-level guidance in a friendly, conversational way.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 FitGenZ AI. Your health is our priority.</p>
+            <p class="disclaimer">Always consult with a healthcare professional before starting any new fitness program.</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
